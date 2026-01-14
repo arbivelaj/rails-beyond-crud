@@ -1,0 +1,12 @@
+<h1>here are our top restaurants</h1>
+
+
+<%#= iterate over the restaurants with 5 stars %>
+
+<ul>
+  <% @top_restaurants.each do |restaurant| %>
+    <li>
+      <p><%= restaurant.name %>, located in <%= restaurant.address %></p>
+    </li>
+  <% end %>
+</ul>

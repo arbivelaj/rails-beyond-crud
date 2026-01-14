@@ -1,0 +1,6 @@
+<h2>add a new review for <%= @restaurant.name %></h2>
+
+<%= simple_form_for [@restaurant, @review] do |f| %>
+  <%= f.input :content %>
+  <%= f.submit "review it" %>
+<% end %>
